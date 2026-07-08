@@ -100,7 +100,7 @@ export default function Dashboard() {
     <div className="dashboard">
       {/* Navbar */}
       <nav className="navbar">
-        <div className="nav-brand">🛍️ Product Dashboard</div>
+        <div className="nav-brand">🛍️ Product Dashboard  Sabat ali  </div>
         <div className="nav-right">
           <span className="nav-user">👤 {user?.email}</span>
           <button className="btn-logout" onClick={handleLogout}>Logout</button>
